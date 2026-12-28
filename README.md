@@ -1,3 +1,6 @@
+<img width="1467" height="290" alt="grafik" src="https://github.com/user-attachments/assets/1b529e32-8ffb-4267-b00e-332094b769d6" />
+
+
 # OpenWX Wetterstation
 
 Dashboard for wireless weather sensors on **Android** and **Windows**. A software defined radio
@@ -19,6 +22,9 @@ Part of the OpenWX family ([OpenWX.de](https://openwx.de)), built on the Phoenix
 - **Sweep:** spectrum sweep to find sensors and interference.
 - **Web WX:** Open-Meteo weather as a backup when no sensor is in range.
 - Runs 24/7: foreground service on Android, 8 days of history in memory, monthly CSV files on disk.
+
+<img width="1649" height="887" alt="grafik" src="https://github.com/user-attachments/assets/870c1ddf-4957-461b-9831-f59370ac3351" />
+
 
 ## Receivers and platforms
 
