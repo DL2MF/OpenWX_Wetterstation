@@ -8,6 +8,7 @@
 - Unused PhoenixSDR decoders and drivers removed (native library 17 -> 5.5 MB).
   Default Web WX place: Hannover.
 - Unused code and imports removed. No longer beta.
+- Windows: file properties of Wetterstation.exe show 0.5.6.
 
 ## 0.5.5 beta (2026-12-11)
 
