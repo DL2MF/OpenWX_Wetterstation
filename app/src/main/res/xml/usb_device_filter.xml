@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Airspy R2 / Airspy Mini (1d50:60a1) -->
+    <usb-device vendor-id="7504" product-id="24737" />
+    <!-- RTL2832U dongles (0bda:2832, 2838, 2835, 2836, 2837, 2814, 2821) -->
+    <usb-device vendor-id="3034" product-id="10290" />
+    <usb-device vendor-id="3034" product-id="10296" />
+    <usb-device vendor-id="3034" product-id="10293" />
+    <usb-device vendor-id="3034" product-id="10294" />
+    <usb-device vendor-id="3034" product-id="10295" />
+    <usb-device vendor-id="3034" product-id="10260" />
+    <usb-device vendor-id="3034" product-id="10273" />
+</resources>

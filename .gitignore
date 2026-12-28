@@ -1,0 +1,27 @@
+# Gradle / Kotlin / IDE
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+.externalNativeBuild/
+captures/
+.idea/
+*.iml
+local.properties
+
+# Native Windows build output (desktop/native/build_native_win.ps1)
+desktop/native/build/
+desktop/native/out/
+
+# Release files and signing keys
+dist/
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log

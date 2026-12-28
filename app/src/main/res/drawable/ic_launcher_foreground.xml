@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sun behind a cloud, with radio waves: Wetterstation (adaptive icon, safe zone 66 dp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFB800"
+        android:pathData="M61,32m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:strokeColor="#FFFFCC40" android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M61,16v4M61,44v4M45,32h4M73,32h4M49.7,20.7l2.8,2.8M69.5,40.5l2.8,2.8M72.3,20.7l-2.8,2.8" />
+    <path android:fillColor="#FFF5F9FF"
+        android:pathData="M38,72h34a9,9 0,0 0,0 -18a13,13 0,0 0,-25 -2a10,10 0,0 0,-9 20z" />
+    <path android:strokeColor="#FF29BDE3" android:strokeWidth="3.2" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M30,70a8,8 0,0 1,8 8M30,62a16,16 0,0 1,16 16" />
+    <path android:fillColor="#FF29BDE3" android:pathData="M30,78m-2.6,0a2.6,2.6 0,1 1,5.2 0a2.6,2.6 0,1 1,-5.2 0" />
+</vector>
